@@ -1,0 +1,10 @@
+<app-add-crud (crudAdd) = addCrud($event)></app-add-crud>
+<h4 class="text-center>">your cruds</h4>
+
+<div *ngFor = "let Crud of cruds">
+    <app-crud-item [Crud]="Crud"(crudDelete)="deleteCrud($event)"></app-crud-item>
+</div>
+
+
+
+

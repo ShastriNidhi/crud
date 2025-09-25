@@ -1,0 +1,17 @@
+<div class ="my-3">
+<h3 class ="text-center"> Add cruds</h3>
+<div *ngFor = "let Crud of cruds">
+    <app-crud-item [Crud]="Crud"(crudDelete)="deleteCrud($event)"></app-crud-item>
+
+    <form (ngsubmit)="onSubmit()">
+  <div class="mb-3">
+    <label for="title"> Crud Title</label>
+    <input type="text" [(ngModel)]="title" class="form-control" id="title" name="title">
+  </div>
+  <div class="mb-3">
+    <label for="desc">Description</label>
+    <input type="text" id="desc" name="desc" [(ngModel)]="desc">
+  </div>
+  <button type="submit" class="btn btn-primary">Add Crud</button>
+</form> 
+</div>
